@@ -1,1 +1,1 @@
-# music-file-style(daoxiang/leiqiao)
+# music-file-style
